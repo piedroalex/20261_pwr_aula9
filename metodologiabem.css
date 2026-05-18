@@ -1,0 +1,14 @@
+// bloco
+.menu {
+    color: black;
+}
+
+// elemento 
+.menu__item {
+    color: red;
+}
+
+// modificador
+.menu--disabled {
+    color: white;
+}
